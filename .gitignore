@@ -1,0 +1,33 @@
+# compiled binaries
+*.out
+*.exe
+*.app
+*.bin
+
+# object files
+*.o
+*.obj
+
+# static / shared libraries
+*.a
+*.so
+*.dylib
+
+# macOS
+.DS_Store
+
+# build folders
+build/
+cmake-build-*/
+bin/
+
+# test executables
+tests/test_*
+
+# editor files
+.vscode/
+.idea/
+
+# temporary files
+*.log
+*.tmp
